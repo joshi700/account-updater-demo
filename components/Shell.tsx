@@ -119,6 +119,14 @@ export default function Shell({ children }: { children: React.ReactNode }) {
 
       <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6">{children}</main>
 
+      <footer className="border-t border-stone-200">
+        <div className="mx-auto max-w-7xl px-4 py-4 text-sm sm:px-6">
+          <a href="https://mastercard-gateway-demo-hub.vercel.app" className="text-indigo-700 hover:text-indigo-900 hover:underline">
+            ← Back to Demo Hub
+          </a>
+        </div>
+      </footer>
+
       {picker && <ScenarioPicker onClose={() => setPicker(false)} />}
       <GuidedPanel />
     </div>
